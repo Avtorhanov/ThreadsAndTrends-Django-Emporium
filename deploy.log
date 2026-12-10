@@ -1,0 +1,517 @@
+SECRET_KEY сгенерирован.
+DB_PASSWORD сгенерирован.
+
+[1;32m==> Сборка и запуск (первый раз — 5–15 минут)[0m
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.23kB done
+#1 DONE 0.0s
+
+#2 [worker internal] load build definition from Dockerfile
+#2 transferring dockerfile: 30B
+#2 transferring dockerfile: 939B 0.0s done
+#2 DONE 0.0s
+
+#3 [backup internal] load build definition from backup.Dockerfile
+#3 transferring dockerfile: 213B 0.0s done
+#3 DONE 0.0s
+
+#4 [caddy internal] load build definition from edge.Dockerfile
+#4 transferring dockerfile: 1.03kB 0.0s done
+#4 DONE 0.0s
+
+#5 [auth] library/caddy:pull token for registry-1.docker.io
+#5 DONE 0.0s
+
+#6 [auth] library/python:pull token for registry-1.docker.io
+#6 DONE 0.0s
+
+#7 [auth] library/node:pull token for registry-1.docker.io
+#7 DONE 0.0s
+
+#8 [auth] library/postgres:pull token for registry-1.docker.io
+#8 DONE 0.0s
+
+#9 [scheduler internal] load metadata for docker.io/library/python:3.12-slim
+#9 ...
+
+#10 [caddy internal] load metadata for docker.io/library/caddy:2-alpine
+#10 DONE 0.3s
+
+#9 [worker internal] load metadata for docker.io/library/python:3.12-slim
+#9 DONE 0.3s
+
+#11 [scheduler internal] load .dockerignore
+#11 transferring context: 211B done
+#11 DONE 0.0s
+
+#12 [backup internal] load metadata for docker.io/library/postgres:16-alpine
+#12 DONE 0.3s
+
+#13 [backup internal] load .dockerignore
+#13 transferring context: 2B done
+#13 DONE 0.0s
+
+#14 [caddy internal] load metadata for docker.io/library/node:22-slim
+#14 DONE 0.3s
+
+#15 [caddy internal] load build context
+#15 transferring context: 1.10MB 0.0s done
+#15 DONE 0.0s
+
+#16 [app 1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#16 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 done
+#16 ...
+
+#17 [scheduler internal] load build context
+#17 transferring context: 7.16MB 0.1s done
+#17 DONE 0.1s
+
+#16 [app 1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#16 sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217 1.75kB / 1.75kB done
+#16 sha256:d497f3e5689c500c07dd6c13dee73cd21ed4da604e09ecd99059843c09ab8cd6 5.66kB / 5.66kB done
+#16 sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 10.37kB / 10.37kB done
+#16 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+#16 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 9.44MB / 29.84MB 0.3s
+#16 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.3s done
+#16 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0B / 12.12MB 0.3s
+#16 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 18.87MB / 29.84MB 0.4s
+#16 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 10.49MB / 12.12MB 0.4s
+#16 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.36MB / 29.84MB 0.5s
+#16 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.5s done
+#16 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 0B / 248B 0.5s
+#16 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#16 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.5s done
+#16 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.5s done
+#16 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.9s done
+#16 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6
+#16 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#16 ...
+
+#18 [caddy stage-1 1/4] FROM docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+#18 resolve docker.io/library/caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 0.0s done
+#18 sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 8.99kB / 8.99kB done
+#18 sha256:fc9cbc100585871d18d4e451cca7021785c90a7006087427ae5ceb3e4efe6424 1.92kB / 1.92kB done
+#18 sha256:5813f7eb9b94fac4970f9f576695fe1ed1d53d41586fd3eaa350caf7c4627d9c 6.96kB / 6.96kB done
+#18 sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 3.85MB / 3.85MB 0.9s done
+#18 extracting sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 0.1s done
+#18 sha256:c4d6974dbf71e422d13654405f502ff60ea306943b999003c012ecc6dd93d317 2.80MB / 2.80MB 1.0s done
+#18 sha256:e3a802d3a0a957e15ac518be2f3f3e786b9965895265888c3390753c81d1c085 7.50kB / 7.50kB 1.0s done
+#18 sha256:5000c332a1cc372a1a248c2923696c0bc7817d213f2db0f4161fc18a3fc17cd7 18.13MB / 18.13MB 1.3s done
+#18 extracting sha256:c4d6974dbf71e422d13654405f502ff60ea306943b999003c012ecc6dd93d317 0.1s done
+#18 extracting sha256:e3a802d3a0a957e15ac518be2f3f3e786b9965895265888c3390753c81d1c085 done
+#18 sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 32B / 32B 1.1s done
+#18 extracting sha256:5000c332a1cc372a1a248c2923696c0bc7817d213f2db0f4161fc18a3fc17cd7 0.3s done
+#18 extracting sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 done
+#18 DONE 1.6s
+
+#16 [app 1/7] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#16 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#16 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#16 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.6s done
+#16 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233
+#16 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 done
+#16 DONE 2.9s
+
+#19 [caddy stage-1 2/4] COPY deploy/Caddyfile /etc/caddy/Caddyfile
+#19 DONE 1.3s
+
+#20 [app 2/7] WORKDIR /app
+#20 ...
+
+#21 [caddy panel 1/7] FROM docker.io/library/node:22-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070
+#21 resolve docker.io/library/node:22-slim@sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070 0.0s done
+#21 sha256:bb1bfa8eeb0ecbb463fc52f1b689d147b73f53cc57ab6cf0d22eb27504e27070 5.22kB / 5.22kB done
+#21 sha256:7d44e1134e45410e9d513b5b0ca605e0d5b2140eee40fcf77e85f3dded87e4ce 1.93kB / 1.93kB done
+#21 sha256:7dfa97071740a6730106eca79b14d317ab14856f0f1e0ada9e911f50f1ddfaa9 6.77kB / 6.77kB done
+#21 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 28.25MB / 28.25MB 0.8s done
+#21 sha256:113023ab6545606ccc0fcf29598f6665fa4aaa13b1aaecdb10e3fcdf9ac840d5 3.31kB / 3.31kB 0.6s done
+#21 sha256:7b4a092553c14a2eae49a3208c5837b7ab0098e5972998e626cc438149f4f83d 50.00MB / 50.00MB 1.1s done
+#21 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 1.2s done
+#21 sha256:6eed964225b62fcb4e68304a67925c25f0d7097b5bf171b966b7b4df3792b979 1.71MB / 1.71MB 0.9s done
+#21 sha256:71b5e3e9b03795687c571302d377aae0a55313ccb8323bcbb42a7ca27aeb070c 448B / 448B 0.9s done
+#21 extracting sha256:113023ab6545606ccc0fcf29598f6665fa4aaa13b1aaecdb10e3fcdf9ac840d5 done
+#21 extracting sha256:7b4a092553c14a2eae49a3208c5837b7ab0098e5972998e626cc438149f4f83d 1.2s done
+#21 extracting sha256:6eed964225b62fcb4e68304a67925c25f0d7097b5bf171b966b7b4df3792b979 0.0s done
+#21 extracting sha256:71b5e3e9b03795687c571302d377aae0a55313ccb8323bcbb42a7ca27aeb070c done
+#21 DONE 4.6s
+
+#22 [caddy panel 2/7] WORKDIR /src
+#22 DONE 0.1s
+
+#23 [backup 1/2] FROM docker.io/library/postgres:16-alpine@sha256:a0aa83bb6b608d6d3471e79745b6be0fd25f09d1ae6a2ad87bb4b0074816ffbf
+#23 resolve docker.io/library/postgres:16-alpine@sha256:a0aa83bb6b608d6d3471e79745b6be0fd25f09d1ae6a2ad87bb4b0074816ffbf done
+#23 extracting sha256:916b0eb93fdee80c2fba4dbe91e5d1bec47c7d8424a3a15ad7f7526b3032a30b 0.1s done
+#23 sha256:a0aa83bb6b608d6d3471e79745b6be0fd25f09d1ae6a2ad87bb4b0074816ffbf 10.30kB / 10.30kB done
+#23 sha256:9097855ad67b41e8994ab4656d0862563e53bb841c7256d23784d40c16a1781b 901.06kB / 901.06kB 0.1s done
+#23 sha256:0f410340a957d2bb9eadadc1daf1e35b65249ff825af1c55db29e246d5d0abda 116B / 116B 0.1s done
+#23 sha256:27d27886f93b1947c752a8132c4e9d4a6acae4b5eaa144079e821c9a42fd1e07 114.20MB / 114.20MB 1.3s done
+#23 sha256:5d522d0586817f1c679d9ae2c1952fc2989fefe65d48738982b48501c558f6ee 2.87kB / 2.87kB done
+#23 sha256:1041b4d17c2e92c48f1a882907c9a8adc558a9662addf35f351b22e4f629d3ab 8.87kB / 8.87kB done
+#23 sha256:916b0eb93fdee80c2fba4dbe91e5d1bec47c7d8424a3a15ad7f7526b3032a30b 3.87MB / 3.87MB 0.1s done
+#23 sha256:898651e0ce15f5cf8a23a89bdf28c48c2868b37ba47f7e5f2172900d131ee5b5 1.00kB / 1.00kB 0.1s done
+#23 sha256:500db269cc2e09d2a3b0c2d12b467e0fcb62c18c91fdef1a59f3071e17706f4b 171B / 171B 0.1s done
+#23 sha256:23754c26a4adc19f17b2f9a6885764002429eb19c5201daeaee7b62fb9039771 9.67kB / 9.67kB 0.2s done
+#23 sha256:572487191001f1c632cb6fa016db36a5a09ad2d360dd7c286060511d021daf25 166B / 166B 0.2s done
+#23 sha256:e2a854d6d25eaa2eba92d5792423df23f70b1f6ea1e324354ccc7fa3e49266a6 6.10kB / 6.10kB 0.2s done
+#23 sha256:aaf58bcf45308abec7e2a99850c6b5ac8b94ddf9fd99549ff63b2adf24dd2f27 183B / 183B 0.2s done
+#23 extracting sha256:898651e0ce15f5cf8a23a89bdf28c48c2868b37ba47f7e5f2172900d131ee5b5 done
+#23 extracting sha256:9097855ad67b41e8994ab4656d0862563e53bb841c7256d23784d40c16a1781b 0.0s done
+#23 extracting sha256:500db269cc2e09d2a3b0c2d12b467e0fcb62c18c91fdef1a59f3071e17706f4b done
+#23 extracting sha256:0f410340a957d2bb9eadadc1daf1e35b65249ff825af1c55db29e246d5d0abda done
+#23 extracting sha256:27d27886f93b1947c752a8132c4e9d4a6acae4b5eaa144079e821c9a42fd1e07 2.4s done
+#23 extracting sha256:23754c26a4adc19f17b2f9a6885764002429eb19c5201daeaee7b62fb9039771 done
+#23 extracting sha256:572487191001f1c632cb6fa016db36a5a09ad2d360dd7c286060511d021daf25 done
+#23 extracting sha256:e2a854d6d25eaa2eba92d5792423df23f70b1f6ea1e324354ccc7fa3e49266a6 done
+#23 extracting sha256:aaf58bcf45308abec7e2a99850c6b5ac8b94ddf9fd99549ff63b2adf24dd2f27 done
+#23 DONE 4.7s
+
+#20 [worker 2/7] WORKDIR /app
+#20 DONE 1.8s
+
+#24 [caddy stage-1 3/4] COPY deploy/maintenance.html /srv/errors/maintenance.html
+#24 DONE 1.8s
+
+#25 [app 3/7] COPY requirements/ requirements/
+#25 DONE 0.0s
+
+#26 [caddy panel 3/7] COPY openapi/ openapi/
+#26 DONE 0.0s
+
+#27 [caddy panel 4/7] COPY admin-panel/package.json admin-panel/package-lock.json admin-panel/.npmrc admin-panel/
+#27 DONE 0.0s
+
+#28 [app 4/7] RUN pip install -r requirements/prod.txt
+#28 ...
+
+#29 [backup 2/2] RUN apk add --no-cache rclone
+#29 0.469 (1/1) Installing rclone (1.76.0-r0)
+#29 1.072 Executing busybox-1.38.0-r9.trigger
+#29 1.077 OK: 351.5 MiB in 46 packages
+#29 DONE 1.2s
+
+#30 [backup] exporting to image
+#30 exporting layers
+#30 exporting layers 0.2s done
+#30 writing image sha256:1a0685461076aaf07f7c16ca4acb4a8d686dac8011db104f8f60bf4073ba1af7 done
+#30 naming to docker.io/library/didi-shop-backup:latest done
+#30 DONE 0.2s
+
+#31 [backup] resolving provenance for metadata file
+#31 DONE 0.0s
+
+#28 [app 4/7] RUN pip install -r requirements/prod.txt
+#28 1.407 Collecting Django==5.2.18 (from -r /app/requirements/base.txt (line 2))
+#28 1.430   Downloading django-5.2.18-py3-none-any.whl.metadata (4.1 kB)
+#28 1.452 Collecting djangorestframework==3.18.3 (from -r /app/requirements/base.txt (line 3))
+#28 1.456   Downloading djangorestframework-3.18.3-py3-none-any.whl.metadata (7.8 kB)
+#28 1.470 Collecting drf-spectacular==0.30.0 (from -r /app/requirements/base.txt (line 4))
+#28 1.474   Downloading drf_spectacular-0.30.0-py3-none-any.whl.metadata (14 kB)
+#28 1.486 Collecting djangorestframework-simplejwt==5.5.1 (from -r /app/requirements/base.txt (line 5))
+#28 1.490   Downloading djangorestframework_simplejwt-5.5.1-py3-none-any.whl.metadata (4.6 kB)
+#28 1.498 Collecting django-tasks==0.12.0 (from -r /app/requirements/base.txt (line 7))
+#28 1.504   Downloading django_tasks-0.12.0-py3-none-any.whl.metadata (8.9 kB)
+#28 1.509 Collecting django-tasks-db==0.13.0 (from django-tasks-db[compat]==0.13.0->-r /app/requirements/base.txt (line 8))
+#28 1.515   Downloading django_tasks_db-0.13.0-py3-none-any.whl.metadata (4.3 kB)
+#28 1.526 Collecting psycopg==3.3.6 (from psycopg[binary]==3.3.6->-r /app/requirements/base.txt (line 9))
+#28 1.531   Downloading psycopg-3.3.6-py3-none-any.whl.metadata (4.4 kB)
+#28 1.551 Collecting redis==8.1.0 (from -r /app/requirements/base.txt (line 10))
+#28 1.555   Downloading redis-8.1.0-py3-none-any.whl.metadata (16 kB)
+#28 1.677 Collecting pillow==12.3.0 (from -r /app/requirements/base.txt (line 11))
+#28 1.683   Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#28 1.695 Collecting python-dotenv==1.2.4 (from -r /app/requirements/base.txt (line 12))
+#28 1.700   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#28 1.714 Collecting gunicorn==26.2.0 (from -r requirements/prod.txt (line 2))
+#28 1.720   Downloading gunicorn-26.2.0-py3-none-any.whl.metadata (5.5 kB)
+#28 1.768 Collecting sentry-sdk==2.72.0 (from -r requirements/prod.txt (line 4))
+#28 1.777   Downloading sentry_sdk-2.72.0-py3-none-any.whl.metadata (11 kB)
+#28 1.800 Collecting asgiref>=3.8.1 (from Django==5.2.18->-r /app/requirements/base.txt (line 2))
+#28 1.836   Downloading asgiref-3.13.0-py3-none-any.whl.metadata (12 kB)
+#28 1.845 Collecting sqlparse>=0.3.1 (from Django==5.2.18->-r /app/requirements/base.txt (line 2))
+#28 1.850   Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+#28 1.895 Collecting uritemplate>=2.0.0 (from drf-spectacular==0.30.0->-r /app/requirements/base.txt (line 4))
+#28 1.899   Downloading uritemplate-4.2.0-py3-none-any.whl.metadata (2.6 kB)
+#28 1.921 Collecting PyYAML>=5.1 (from drf-spectacular==0.30.0->-r /app/requirements/base.txt (line 4))
+#28 1.925   Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#28 1.941 Collecting jsonschema>=2.6.0 (from drf-spectacular==0.30.0->-r /app/requirements/base.txt (line 4))
+#28 1.944   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+#28 1.953 Collecting inflection>=0.3.1 (from drf-spectacular==0.30.0->-r /app/requirements/base.txt (line 4))
+#28 1.957   Downloading inflection-0.6.1-py3-none-any.whl.metadata (2.0 kB)
+#28 1.991 Collecting pyjwt>=1.7.1 (from djangorestframework-simplejwt==5.5.1->-r /app/requirements/base.txt (line 5))
+#28 1.994   Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+#28 2.006 Collecting typing_extensions (from django-tasks==0.12.0->-r /app/requirements/base.txt (line 7))
+#28 2.010   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#28 ...
+
+#32 [caddy panel 5/7] RUN cd admin-panel && npm ci --no-audit --no-fund
+#32 1.914 
+#32 1.914 added 61 packages in 2s
+#32 1.915 npm notice
+#32 1.915 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#32 1.915 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#32 1.915 npm notice To update run: npm install -g npm@12.2.3
+#32 1.915 npm notice
+#32 DONE 2.0s
+
+#33 [caddy panel 6/7] COPY admin-panel/ admin-panel/
+#33 DONE 0.0s
+
+#28 [app 4/7] RUN pip install -r requirements/prod.txt
+#28 2.022 Collecting django-stubs-ext (from django-tasks==0.12.0->-r /app/requirements/base.txt (line 7))
+#28 2.026   Downloading django_stubs_ext-6.1.3-py3-none-any.whl.metadata (3.7 kB)
+#28 2.046 Collecting urllib3>=1.26.11 (from sentry-sdk==2.72.0->-r requirements/prod.txt (line 4))
+#28 2.050   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#28 2.069 Collecting certifi (from sentry-sdk==2.72.0->-r requirements/prod.txt (line 4))
+#28 2.078   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#28 2.193 Collecting psycopg-binary==3.3.6 (from psycopg[binary]==3.3.6->-r /app/requirements/base.txt (line 9))
+#28 2.197   Downloading psycopg_binary-3.3.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.7 kB)
+#28 2.206 Collecting attrs>=22.2.0 (from jsonschema>=2.6.0->drf-spectacular==0.30.0->-r /app/requirements/base.txt (line 4))
+#28 2.210   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#28 2.217 Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=2.6.0->drf-spectacular==0.30.0->-r /app/requirements/base.txt (line 4))
+#28 2.221   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+#28 2.233 Collecting referencing>=0.28.4 (from jsonschema>=2.6.0->drf-spectacular==0.30.0->-r /app/requirements/base.txt (line 4))
+#28 2.238   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+#28 2.409 Collecting rpds-py>=0.25.0 (from jsonschema>=2.6.0->drf-spectacular==0.30.0->-r /app/requirements/base.txt (line 4))
+#28 2.413   Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+#28 2.436 Downloading django-5.2.18-py3-none-any.whl (8.3 MB)
+#28 2.509    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.3/8.3 MB 123.1 MB/s eta 0:00:00
+#28 2.514 Downloading djangorestframework-3.18.3-py3-none-any.whl (903 kB)
+#28 2.516    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 904.0/904.0 kB 985.0 MB/s eta 0:00:00
+#28 2.520 Downloading drf_spectacular-0.30.0-py3-none-any.whl (111 kB)
+#28 2.525 Downloading djangorestframework_simplejwt-5.5.1-py3-none-any.whl (107 kB)
+#28 2.531 Downloading django_tasks-0.12.0-py3-none-any.whl (15 kB)
+#28 2.534 Downloading django_tasks_db-0.13.0-py3-none-any.whl (31 kB)
+#28 2.539 Downloading psycopg-3.3.6-py3-none-any.whl (215 kB)
+#28 2.543 Downloading redis-8.1.0-py3-none-any.whl (560 kB)
+#28 2.545    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 560.6/560.6 kB 1.2 GB/s eta 0:00:00
+#28 2.549 Downloading pillow-12.3.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+#28 2.567    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 415.4 MB/s eta 0:00:00
+#28 2.571 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#28 2.575 Downloading gunicorn-26.2.0-py3-none-any.whl (228 kB)
+#28 2.583 Downloading sentry_sdk-2.72.0-py3-none-any.whl (544 kB)
+#28 2.585    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 544.8/544.8 kB 886.9 MB/s eta 0:00:00
+#28 2.589 Downloading psycopg_binary-3.3.6-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.2 MB)
+#28 2.602    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 433.8 MB/s eta 0:00:00
+#28 2.607 Downloading asgiref-3.13.0-py3-none-any.whl (27 kB)
+#28 2.613 Downloading inflection-0.6.1-py3-none-any.whl (6.3 kB)
+#28 2.617 Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+#28 2.621 Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+#28 2.627 Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+#28 2.629    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 1.2 GB/s eta 0:00:00
+#28 2.633 Downloading sqlparse-0.6.1-py3-none-any.whl (51 kB)
+#28 2.637 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#28 2.642 Downloading uritemplate-4.2.0-py3-none-any.whl (11 kB)
+#28 2.646 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#28 2.651 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#28 2.656 Downloading django_stubs_ext-6.1.3-py3-none-any.whl (11 kB)
+#28 2.661 Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+#28 2.665 Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+#28 2.670 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+#28 2.674 Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (371 kB)
+#28 2.775 Installing collected packages: urllib3, uritemplate, typing_extensions, sqlparse, rpds-py, redis, PyYAML, python-dotenv, pyjwt, psycopg-binary, pillow, inflection, gunicorn, certifi, attrs, asgiref, sentry-sdk, referencing, psycopg, Django, jsonschema-specifications, djangorestframework, django-stubs-ext, jsonschema, djangorestframework-simplejwt, django-tasks-db, django-tasks, drf-spectacular
+#28 6.158 Successfully installed Django-5.2.18 PyYAML-6.0.4 asgiref-3.13.0 attrs-26.1.0 certifi-2026.11.20 django-stubs-ext-6.1.3 django-tasks-0.12.0 django-tasks-db-0.13.0 djangorestframework-3.18.3 djangorestframework-simplejwt-5.5.1 drf-spectacular-0.30.0 gunicorn-26.2.0 inflection-0.6.1 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 pillow-12.3.0 psycopg-3.3.6 psycopg-binary-3.3.6 pyjwt-2.15.1 python-dotenv-1.2.4 redis-8.1.0 referencing-0.37.0 rpds-py-2026.9.1 sentry-sdk-2.72.0 sqlparse-0.6.1 typing_extensions-4.16.0 uritemplate-4.2.0 urllib3-2.8.0
+#28 6.161 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#28 DONE 6.4s
+
+#34 [scheduler 5/7] RUN useradd --create-home --uid 1000 app     && mkdir -p /data/media /app/staticfiles /srv/static     && chown -R app:app /data /app /srv/static
+#34 DONE 0.1s
+
+#35 [scheduler 6/7] COPY --chown=app:app . .
+#35 DONE 0.1s
+
+#36 [worker 7/7] RUN chmod +x docker/entrypoint.sh     && SECRET_KEY=build-only DB_NAME=x DB_USER=x DB_PASSWORD=x        python manage.py collectstatic --noinput -v0
+#36 DONE 1.3s
+
+#37 [app] exporting to image
+#37 exporting layers
+#37 exporting layers 0.7s done
+#37 writing image sha256:83cde170baff1dab2336ec107c7357768f0f2ebd3bf17d8edf1217721ab2c253 done
+#37 naming to docker.io/library/didi-shop-app:latest done
+#37 DONE 0.7s
+
+#38 [worker] exporting to image
+#38 exporting layers 0.7s done
+#38 writing image sha256:83cde170baff1dab2336ec107c7357768f0f2ebd3bf17d8edf1217721ab2c253 done
+#38 naming to docker.io/library/didi-shop-app:latest done
+#38 DONE 0.7s
+
+#39 [worker] resolving provenance for metadata file
+#39 DONE 0.0s
+
+#40 [scheduler] exporting to image
+#40 exporting layers 0.7s done
+#40 writing image sha256:83cde170baff1dab2336ec107c7357768f0f2ebd3bf17d8edf1217721ab2c253 done
+#40 naming to docker.io/library/didi-shop-app:latest done
+#40 DONE 0.7s
+
+#41 [scheduler] resolving provenance for metadata file
+#41 DONE 0.0s
+
+#42 [app] resolving provenance for metadata file
+#42 DONE 0.0s
+
+#43 [caddy panel 7/7] RUN cd admin-panel && npm run build
+#43 0.169 
+#43 0.169 > didi-shop-admin-panel@1.0.0 prebuild
+#43 0.169 > npm run gen:api
+#43 0.169 
+#43 0.240 
+#43 0.240 > didi-shop-admin-panel@1.0.0 gen:api
+#43 0.240 > openapi-typescript ../openapi/schema.yml -o src/api/schema.d.ts
+#43 0.240 
+#43 0.660 ✨ openapi-typescript 7.13.0
+#43 0.895 🚀 ../openapi/schema.yml → src/api/schema.d.ts [236.7ms]
+#43 0.907 
+#43 0.907 > didi-shop-admin-panel@1.0.0 build
+#43 0.907 > tsc --noEmit && vite build
+#43 0.907 
+#43 6.316 vite v8.3.4 building client environment for production...
+#43 6.327 transforming...
+#43 6.347 <script src="/panel/theme-init.js"> in "/index.html" can't be bundled without type="module" attribute
+#43 6.453 ✓ 175 modules transformed.
+#43 6.513 rendering chunks...
+#43 6.589 computing gzip size...
+#43 6.594 dist/index.html                                              0.59 kB │ gzip:  0.36 kB
+#43 6.594 dist/assets/manrope-cyrillic-wght-normal-Dvxsihut.woff2     14.50 kB
+#43 6.594 dist/assets/manrope-latin-wght-normal-DHIcAJRg.woff2        24.83 kB
+#43 6.594 dist/assets/unbounded-cyrillic-wght-normal-C627f1f8.woff2   31.42 kB
+#43 6.594 dist/assets/unbounded-latin-wght-normal-D5afBTBx.woff2      50.90 kB
+#43 6.594 dist/assets/index-D-6mcaMQ.css                             148.83 kB │ gzip: 21.63 kB
+#43 6.594 dist/assets/useDebouncedValue-C9O6Jt8b.js                    0.21 kB │ gzip:  0.17 kB
+#43 6.594 dist/assets/FiltersToggle-cjQNgGcv.js                        0.33 kB │ gzip:  0.27 kB
+#43 6.594 dist/assets/BackLink-CF_KjSm3.js                             0.37 kB │ gzip:  0.30 kB
+#43 6.594 dist/assets/agreement-0xGHN0UN.js                            0.43 kB │ gzip:  0.26 kB
+#43 6.594 dist/assets/Table-gCobObTM.js                                0.75 kB │ gzip:  0.47 kB
+#43 6.594 dist/assets/useUnsavedGuard-B2A2jQon.js                      0.77 kB │ gzip:  0.48 kB
+#43 6.594 dist/assets/ScalePicker-DBseaU2_.js                          0.87 kB │ gzip:  0.44 kB
+#43 6.594 dist/assets/orderFlow-rViOEWT1.js                            0.88 kB │ gzip:  0.44 kB
+#43 6.594 dist/assets/content-BnMankGW.js                              1.04 kB │ gzip:  0.40 kB
+#43 6.594 dist/assets/useContent-C7E7VACy.js                           1.10 kB │ gzip:  0.64 kB
+#43 6.594 dist/assets/LookSection-C_4KQT5h.js                          1.20 kB │ gzip:  0.70 kB
+#43 6.594 dist/assets/orders-BwL91aBZ.js                               1.75 kB │ gzip:  0.82 kB
+#43 6.594 dist/assets/ImagesEditor-Cc8C1xt6.js                         1.93 kB │ gzip:  0.99 kB
+#43 6.594 dist/assets/ColorLinkSheet-CSz1lcNw.js                       2.09 kB │ gzip:  1.05 kB
+#43 6.594 dist/assets/CategorySheet-HnbMuSMw.js                        2.10 kB │ gzip:  1.05 kB
+#43 6.594 dist/assets/Icon-urcYBhnl.js                                 2.82 kB │ gzip:  1.49 kB
+#43 6.594 dist/assets/PanelLookPage-BxTZaXvu.js                        3.19 kB │ gzip:  1.21 kB
+#43 6.594 dist/assets/ArticlesPage-Bbp1GLk5.js                         3.60 kB │ gzip:  1.54 kB
+#43 6.594 dist/assets/useCatalog-DJR6D6QU.js                           3.83 kB │ gzip:  1.21 kB
+#43 6.594 dist/assets/ArticleEditPage-CVS7WmBu.js                      4.60 kB │ gzip:  2.07 kB
+#43 6.594 dist/assets/CategoriesPage-CcgA4OE4.js                       5.68 kB │ gzip:  2.06 kB
+#43 6.594 dist/assets/StaffPage-DbtcD-iq.js                            7.31 kB │ gzip:  2.74 kB
+#43 6.594 dist/assets/CustomersPage-BuAdqKK5.js                        7.32 kB │ gzip:  2.64 kB
+#43 6.594 dist/assets/client-CJUqIY8_.js                               8.02 kB │ gzip:  3.36 kB
+#43 6.594 dist/assets/AccountPage-BmhSiZGm.js                          8.30 kB │ gzip:  2.77 kB
+#43 6.594 dist/assets/OrdersPage-DS5YUsLB.js                           8.43 kB │ gzip:  3.06 kB
+#43 6.594 dist/assets/PendingPhotos-2eAfSxR8.js                        8.69 kB │ gzip:  3.49 kB
+#43 6.594 dist/assets/ProductDraftsPage-BHCk9Vfx.js                   10.53 kB │ gzip:  3.77 kB
+#43 6.594 dist/assets/OrderDetailPage-DMX33jfK.js                     12.40 kB │ gzip:  4.12 kB
+#43 6.594 dist/assets/ThemePage-CQhbbJHM.js                           12.87 kB │ gzip:  4.31 kB
+#43 6.594 dist/assets/ProductsPage-Dacj6Xns.js                        15.40 kB │ gzip:  4.63 kB
+#43 6.594 dist/assets/ProductBatchPage-HlSrKi5t.js                    19.60 kB │ gzip:  6.54 kB
+#43 6.594 dist/assets/lib-DSPJ2kgJ.js                                 22.18 kB │ gzip:  8.16 kB
+#43 6.594 dist/assets/SettingsPage-DwiV3OOp.js                        22.33 kB │ gzip:  6.85 kB
+#43 6.594 dist/assets/ProductEditPage-4rF0f9TD.js                     22.61 kB │ gzip:  7.18 kB
+#43 6.594 dist/assets/HomeEditorPage-R0Jl2FM-.js                      32.14 kB │ gzip:  8.96 kB
+#43 6.594 dist/assets/App-BVk1cx6o.js                                 33.45 kB │ gzip: 10.77 kB
+#43 6.594 dist/assets/hooks-CkV61ZQ7.js                               72.25 kB │ gzip: 23.95 kB
+#43 6.594 dist/assets/index-Bsd-AljJ.js                              222.04 kB │ gzip: 69.72 kB
+#43 6.594 
+#43 6.595 ✓ built in 278ms
+#43 DONE 6.6s
+
+#44 [caddy stage-1 4/4] COPY --from=panel /src/admin-panel/dist /srv/panel
+#44 DONE 0.0s
+
+#45 [caddy] exporting to image
+#45 exporting layers 0.0s done
+#45 writing image sha256:576daa5fc49d63687acde03628ea01c04cac067bc6a7a99da0f0528ce29a911c done
+#45 naming to docker.io/library/didi-shop-edge:latest done
+#45 DONE 0.0s
+
+#46 [caddy] resolving provenance for metadata file
+#46 DONE 0.0s
+ backup  Built
+ app  Built
+ worker  Built
+ scheduler  Built
+ caddy  Built
+ db Pulling 
+ 916b0eb93fde Already exists 
+ 898651e0ce15 Already exists 
+ 9097855ad67b Already exists 
+ 500db269cc2e Already exists 
+ 0f410340a957 Already exists 
+ 27d27886f93b Already exists 
+ 23754c26a4ad Already exists 
+ 572487191001 Already exists 
+ e2a854d6d25e Already exists 
+ aaf58bcf4530 Already exists 
+ db Pulled 
+ Network didi-shop_default  Creating
+ Network didi-shop_default  Created
+ Volume "didi-shop_caddy_config"  Creating
+ Volume "didi-shop_caddy_config"  Created
+ Volume "didi-shop_media"  Creating
+ Volume "didi-shop_media"  Created
+ Volume "didi-shop_pgdata"  Creating
+ Volume "didi-shop_pgdata"  Created
+ Volume "didi-shop_static"  Creating
+ Volume "didi-shop_static"  Created
+ Volume "didi-shop_caddy_data"  Creating
+ Volume "didi-shop_caddy_data"  Created
+ Container didi-shop-db-1  Creating
+ Container didi-shop-db-1  Created
+ Container didi-shop-app-1  Creating
+ Container didi-shop-app-1  Created
+ Container didi-shop-backup-1  Creating
+ Container didi-shop-worker-1  Creating
+ Container didi-shop-scheduler-1  Creating
+ Container didi-shop-caddy-1  Creating
+ Container didi-shop-caddy-1  Created
+ Container didi-shop-worker-1  Created
+ Container didi-shop-backup-1  Created
+ Container didi-shop-scheduler-1  Created
+ Container didi-shop-db-1  Starting
+ Container didi-shop-db-1  Started
+ Container didi-shop-db-1  Waiting
+ Container didi-shop-db-1  Healthy
+ Container didi-shop-app-1  Starting
+ Container didi-shop-app-1  Started
+ Container didi-shop-app-1  Waiting
+ Container didi-shop-app-1  Waiting
+ Container didi-shop-app-1  Waiting
+ Container didi-shop-app-1  Waiting
+ Container didi-shop-app-1  Healthy
+ Container didi-shop-caddy-1  Starting
+ Container didi-shop-app-1  Healthy
+ Container didi-shop-scheduler-1  Starting
+ Container didi-shop-app-1  Healthy
+ Container didi-shop-worker-1  Starting
+ Container didi-shop-app-1  Healthy
+ Container didi-shop-backup-1  Starting
+ Container didi-shop-scheduler-1  Started
+ Container didi-shop-worker-1  Started
+ Container didi-shop-backup-1  Started
+ Container didi-shop-caddy-1  Started
+ Container didi-shop-db-1  Waiting
+ Container didi-shop-app-1  Waiting
+ Container didi-shop-worker-1  Waiting
+ Container didi-shop-scheduler-1  Waiting
+ Container didi-shop-caddy-1  Waiting
+ Container didi-shop-backup-1  Waiting
+ Container didi-shop-caddy-1  Healthy
+ Container didi-shop-backup-1  Healthy
+ Container didi-shop-worker-1  Healthy
+ Container didi-shop-app-1  Healthy
+ Container didi-shop-db-1  Healthy
+ Container didi-shop-scheduler-1  Healthy
+
+[1;32m==> Проверка[0m
+HTTPS работает.
+
+Готово.
+  Магазин:                         https://localhost/
+  Панель администратора:           https://localhost/panel/   (вход: admin@example.com)
+  Резервная админка Django:        https://localhost/admin/
+  Webhook для ЮKassa:              https://localhost/api/v1/payments/webhook/yookassa/
+  Бэкапы:                          /home/runner/work/ThreadsAndTrends-Django-Emporium/ThreadsAndTrends-Django-Emporium/backups (ежедневно)
